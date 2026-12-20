@@ -1,5 +1,5 @@
-# Name: Tejas kumar Yadaw
-# Roll Number: RU-25-11530
+# Name: Soumyank Chandrasen 
+# Roll Number: RU-25-11452
 # Unit: 3 | Question: 3.1
 from math import isfinite
 
